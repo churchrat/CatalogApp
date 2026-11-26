@@ -1,0 +1,10 @@
+C:\Mihail Krustev 12a\CatalogApp\bin\Debug\CatalogApp.exe.config
+C:\Mihail Krustev 12a\CatalogApp\bin\Debug\CatalogApp.exe
+C:\Mihail Krustev 12a\CatalogApp\bin\Debug\CatalogApp.pdb
+C:\Mihail Krustev 12a\CatalogApp\obj\Debug\CatalogApp.csproj.AssemblyReference.cache
+C:\Mihail Krustev 12a\CatalogApp\obj\Debug\CatalogApp.Form1.resources
+C:\Mihail Krustev 12a\CatalogApp\obj\Debug\CatalogApp.Properties.Resources.resources
+C:\Mihail Krustev 12a\CatalogApp\obj\Debug\CatalogApp.csproj.GenerateResource.cache
+C:\Mihail Krustev 12a\CatalogApp\obj\Debug\CatalogApp.csproj.CoreCompileInputs.cache
+C:\Mihail Krustev 12a\CatalogApp\obj\Debug\CatalogApp.exe
+C:\Mihail Krustev 12a\CatalogApp\obj\Debug\CatalogApp.pdb

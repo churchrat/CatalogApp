@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Mihail Krustev 12a\\CatalogApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|c:\\mihail krustev 12a\\catalogapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|C:\\Mihail Krustev 12a\\CatalogApp\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|C:\\Mihail Krustev 12a\\CatalogApp\\models\\publication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|solutionrelative:models\\publication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|C:\\Mihail Krustev 12a\\CatalogApp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|C:\\Mihail Krustev 12a\\CatalogApp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|c:\\mihail krustev 12a\\catalogapp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|C:\\Mihail Krustev 12a\\CatalogApp\\models\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|solutionrelative:models\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|C:\\Mihail Krustev 12a\\CatalogApp\\services\\catalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75E3332A-6BED-444E-9118-0118436E9E58}|CatalogApp.csproj|solutionrelative:services\\catalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Mihail Krustev 12a\\CatalogApp\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Mihail Krustev 12a\\CatalogApp\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAwwFQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T09:05:42.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Mihail Krustev 12a\\CatalogApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Mihail Krustev 12a\\CatalogApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T07:33:15.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Mihail Krustev 12a\\CatalogApp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Mihail Krustev 12a\\CatalogApp\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T07:29:00.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Catalog.cs",
+              "DocumentMoniker": "C:\\Mihail Krustev 12a\\CatalogApp\\Services\\Catalog.cs",
+              "RelativeDocumentMoniker": "Services\\Catalog.cs",
+              "ToolTip": "C:\\Mihail Krustev 12a\\CatalogApp\\Services\\Catalog.cs",
+              "RelativeToolTip": "Services\\Catalog.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T07:54:12.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "C:\\Mihail Krustev 12a\\CatalogApp\\Models\\Magazine.cs",
+              "RelativeDocumentMoniker": "Models\\Magazine.cs",
+              "ToolTip": "C:\\Mihail Krustev 12a\\CatalogApp\\Models\\Magazine.cs",
+              "RelativeToolTip": "Models\\Magazine.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T07:46:27.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Mihail Krustev 12a\\CatalogApp\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "C:\\Mihail Krustev 12a\\CatalogApp\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T07:42:11.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Publication.cs",
+              "DocumentMoniker": "C:\\Mihail Krustev 12a\\CatalogApp\\Models\\Publication.cs",
+              "RelativeDocumentMoniker": "Models\\Publication.cs",
+              "ToolTip": "C:\\Mihail Krustev 12a\\CatalogApp\\Models\\Publication.cs",
+              "RelativeToolTip": "Models\\Publication.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA4wDQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T07:33:01.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Mihail Krustev 12a\\CatalogApp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Mihail Krustev 12a\\CatalogApp\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T07:30:44.025Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
